@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/")
 def root():
-    return {"message": "Hello Main, FastAPI!"}
+    return {"message": "Hello Test, FastAPI!"}
 
 @app.get("/users/{user_id}")
 def get_user(user_id: int):
